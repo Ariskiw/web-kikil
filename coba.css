@@ -1,0 +1,90 @@
+body {
+    background: #20e207;
+    font-family: 'Times New Roman', Times, serif;
+    margin: 0;
+    padding: 20px;
+}
+
+
+h1 {
+    text-align: center;
+    color: blue;
+    font-family: Verdana, sans-serif;
+    margin-bottom: 40px;
+}
+
+
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+
+.box {
+    width: 300px;
+    height: 150px;
+    background-color: rgb(8, 22, 104);
+    border: 3px solid red;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: darkgreen;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    border-radius: 10px;
+}
+
+
+.biodata {
+    background: rgb(235, 13, 13);
+    padding: 2%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    width: 300px;
+    text-align: center;
+}
+
+
+table {
+    justify-content: center;
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 2px solid #ddd;
+    text-align: left;
+
+}
+
+/* th, td: :active {
+        background-color: lightgreen; 
+} */
+
+th {
+    color: #333;
+    width: 40%;
+}
+
+td {
+    color: #555;
+}
+
+tr:hover {
+    background-color: #f2f2f2;
+}
+
+.oke{
+    background-color: #6200ff   ;
+}
+
+h2  {
+    text-align: left;
+    color: rgb(223, 15, 15);
+    font-family: Verdana, sans-serif;
+    margin-bottom: 40px;
+}
